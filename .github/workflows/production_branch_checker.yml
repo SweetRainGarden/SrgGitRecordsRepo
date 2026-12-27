@@ -32,7 +32,7 @@ on:
     types: [ closed, opened, reopened ]
 jobs:
   production_branch_checker:
-    runs-on: [ 'macos-14' ]
+    runs-on: [ 'macos-26' ]
     permissions:
       contents: read
       packages: write
